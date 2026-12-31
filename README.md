@@ -5,7 +5,7 @@ $ whoami
 alfio salanitri
 
 $ cat role.txt
-Full-Stack Developer & IT Manager @ Industria01 · Catania, Sicily
+Full-Stack Developer & IT Manager · Catania, Sicily
 
 $ declare -a STACK=("Laravel" "PHP" "Next.js" "React" "Python" "Docker" "Linux" "Bash")
 $ declare -a AI=("AI-Agents" "LLM-Pipelines" "RAG" "Embeddings" "Claude-Code")
